@@ -1,0 +1,32 @@
+{
+    "TREASURY": {
+        "address": "TREASURY",
+        "owner": "System Treasury",
+        "role": "SYSTEM",
+        "balance": 993900
+    },
+    "22fe718596986577e7cd2d8293fb55b87f28cd3f3d643c16d305343d61721fcc": {
+        "address": "22fe718596986577e7cd2d8293fb55b87f28cd3f3d643c16d305343d61721fcc",
+        "owner": "Anisa Rahma",
+        "role": "Ahli Gizi",
+        "balance": 620
+    },
+    "245aab5b3ff71b100f265364deb80af37a5215437eb247f36cd933ad231750da": {
+        "address": "245aab5b3ff71b100f265364deb80af37a5215437eb247f36cd933ad231750da",
+        "owner": "API Tester",
+        "role": "Dokter",
+        "balance": 700
+    },
+    "54004b3043ac45f08a0ad90af0d471dbc7223fe95ff0ed4fd7e19fd64cd7dd6e": {
+        "address": "54004b3043ac45f08a0ad90af0d471dbc7223fe95ff0ed4fd7e19fd64cd7dd6e",
+        "owner": "Dr. Sarah",
+        "role": "Dokter",
+        "balance": 700
+    },
+    "e477cb9921246279fdb6893ff21649d93a05bf662b7ae51e58539c4b7e2c9630": {
+        "address": "e477cb9921246279fdb6893ff21649d93a05bf662b7ae51e58539c4b7e2c9630",
+        "owner": "kanjeng gusti bagus suryo ",
+        "role": "Kader Posyandu",
+        "balance": 300
+    }
+}
